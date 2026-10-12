@@ -97,3 +97,9 @@ The foundation study read 22 SHAPER OS V1.15 documents and 10 SHAPER Three Layer
 This is a focused study of the material relevant to collaborative code construction, not an exhaustive audit of either corpus. Historical context informs interpretation; current requirements and the proposed RARMURE contracts remain explicit. Reading a source does not adopt its technology profile or verify its implementation.
 
 The images are preserved as visual development artifacts, with known interpretation limits stated alongside them. Their illustrative code paths, agent roles, and output extensions do not establish a chosen implementation.
+
+## Cooperation exchange refinements — 2026-10-12
+
+Constructive model reviews informed refinements of existing C05–C13, C16–C17, C24–C29, C33–C36 and C41. Canonical cooperation now specifies optional assumption/effect hints, three disagreement exits, retained dissent, bounded child-scope accounting, master attention and human decision briefs. Validation distinguishes target-bound current evidence from historical records and makes required promotion checks explicit. The research sequence adds a paper walkthrough and a protocol/representation comparison. Detector quality, allocation policy, enforcement and master scalability remain unqualified. No application, test execution, benchmark, deployment or new provider dependency follows from the reviews. Model agreement is advisory input, not proof.
+
+The human clarifies two primary outcomes: faster useful progress and better result quality. Coordination mechanisms are means; their value must be related to those outcomes. The [two-question evaluation contract](REQUIREMENTS-AND-VALIDATION.md#the-two-primary-outcome-questions) requires separate reporting, comparable conditions and explicit trade-offs. Neither outcome has been measured.

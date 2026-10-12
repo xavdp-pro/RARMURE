@@ -96,14 +96,14 @@ Feedback loops may occur at any stage. No direct provider response or retrieval 
 | Requirement | Stable ID, statement, authority, priority class, criteria, conditions, and revision |
 | Code element | Stable ID, exact content reference, revision, location, structure, and relationships |
 | Document element | Stable ID, exact text or artifact reference, purpose, and revision |
-| Intention | Agent identity, objective, relevant requirements, target IDs, assumptions, and current status |
+| Intention | Agent identity, objective, relevant requirements, target IDs, assumptions, optional attributed assumption/effect clauses, and current status |
 | Proposal | Base revision, target elements, candidate transformation, dependencies, and expected effects |
 | Working view | An authorized base snapshot plus evolving provisional changes |
 | Candidate | A fixed proposed state with an immutable revision and explicit lineage |
 | Candidate view | Scoped access to a fixed candidate and its associated context |
 | Review | Reviewer identity, assessed revision, objections, evidence, and disposition |
 | Experiment | Candidate manifest, environment, inputs, checks, limits, and observations |
-| Decision | Selected alternatives, rationale, trade-offs, scope, authority, and supporting evidence |
+| Decision | Selected and retained alternatives, rationale, trade-offs, scope, authority, supporting evidence, material dissent, and reopen conditions |
 | Materialization record | Exact input revisions, projected or exported files, transformation/tool versions, and content identities |
 
 The graph includes containment, calls, dependencies, documentation, requirement coverage, review, and evidence relationships. Syntactic analysis can support some edges. Agent-inferred relationships must retain their uncertainty and provenance rather than masquerading as compiler facts.

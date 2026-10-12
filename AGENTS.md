@@ -1,5 +1,8 @@
 # RARMURE Working Instructions
 
+Use the shared working method linked from the README. Explain the concrete need
+before introducing specialist terms; keep the process proportionate to the task.
+
 ## Language
 
 - Converse with the user in French.

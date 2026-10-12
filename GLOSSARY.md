@@ -85,6 +85,10 @@ Search state and assessment are independent. The canonical search labels are `un
 | Executor | A bounded process or agent role running an identified experiment and returning evidence |
 | Presence tag | A temporary, non-exclusive indication of activity; grants neither ownership nor permissions |
 | Intention | A declared objective, scope, assumptions, and expected effects |
+| Assumption/effect clause | Optional attributed property or condition linked to exact references; a matching hint, not an ownership rule or completeness guarantee |
+| Validity set | Recorded revisions and conditions relied on by an evidence record; applicability must be assessed against a stated target |
+| Scope report | A bounded investigation's checkpoints, unresolved frontier, assumptions, resource accounting and incomplete operations |
+| Decision brief | A proportionate account of a question, options, evidence, dissent and reopening conditions; not a correctness certificate |
 | Sandbox | A bounded execution environment for a specified candidate; filesystem exposure alone does not provide complete isolation |
 | Semantic reference | A stable logical object identity plus an explicit authorized resolution mode |
 | Semantic index | A derived retrieval structure mapping semantic similarity to exact object and revision references |

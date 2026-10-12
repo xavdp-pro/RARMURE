@@ -30,6 +30,14 @@ An intention can evolve. Updates should explain a material change in scope or as
 
 Each role receives a prepared, bounded context with source revisions, applicable mandates, dependency assumptions, open objections, missing information, and expected evidence. Required context may span the immediate input, current session, system relationships, or accumulated use. A role that needs a wider horizon requests the relevant material within its data boundary. Reasoning capability does not compensate for absent context; see [Context and continuity](CONTEXT-AND-CONTINUITY.md).
 
+### Comparable assumptions and effects
+
+To notice that one investigation may affect another, retain a plain-language explanation and optionally attach structured assumption or effect clauses. Each clause names an authorized object/requirement reference and revision, a property or condition, its author, and whether the relationship is established or inferred. A bounded experiment can define a small property vocabulary; a universal semantic matcher is not assumed.
+
+Matching clauses, relevant dependency edges, or new observations can create an interaction notification. Such a match suggests possible interaction, not a demonstrated conflict. Absence of a match establishes neither independence nor review coverage. Notifications do not reserve elements, require permission from the first participant, or block another authorized working view. Record acknowledgments and unresolved interaction records separately; receiving a notification does not silently rebase a working view.
+
+For example, a cache worker may rely on an authorization result staying valid during a cache interval, while another worker declares that the result must reflect live revocation. The shared references make the potential tension discoverable. The matcher must still be qualified against missed interactions, vocabulary mismatches, and irrelevant notifications.
+
 ## What triggers a discussion
 
 The system should initiate targeted coordination when a change affects another active intention or invalidates an assumption. Candidate triggers include:
@@ -54,6 +62,14 @@ Agreement records identify the participating contributions and scope. Agreement 
 The discussion protocol should bound repeated debate. When progress stops, participants should identify the missing evidence or decision instead of generating unlimited arguments. Human clarification is appropriate for a genuinely ambiguous requirement or an unmandated trade-off.
 
 Separate the observed discrepancy from proposed explanations. Attach discussions to exact code and requirement references so their decisions remain discoverable after a rename or session change. A minority objection remains assessable on its evidence. Useful unexpected success can also trigger investigation; coordination should discover improvements as well as defects.
+
+### What would resolve the disagreement?
+
+Each material position should state what observation or requirement clarification would change it. Record three different exits: a discriminating check can be run now; an empirical question remains blocked by missing evidence or capability; or an actual requirement/priority gap needs its authorized decision owner. Failure to find an experiment does not automatically make a disagreement a value choice. A vague request for more testing is not a usable resolving condition.
+
+Bound rounds by the declared work budget. Progress requires a relevant new observation, a more precise resolving condition, or a revised proposal; messages alone do not count. If no progress is possible, retain an explicit inconclusive or unresolved result and the reason for pausing. A clarification cannot silently expand a mandate or weaken a mandatory requirement.
+
+Keep material dissent attached to affected revisions and decisions, with the evidence that could resolve it and conditions for reopening it. A reopen condition creates a reassessment request, never an automatic reversal or promotion. A dissenting participant does not gain a veto by declaring an objection; mandatory unmet criteria and missing required validation remain actual promotion blockers.
 
 ## Counter-review in every cycle
 
@@ -93,6 +109,12 @@ The master does not choose a candidate because it has the most votes or the most
 
 The master also compares paths several moves ahead. It records which continuations are worth exploring, which exact checkpoints meet their criteria, and which are rejected under stated conditions. A promising continuation is not a validated result. A reviewer receives a fixed candidate issued for review and relevant evidence, without direct access to the present. Only an explicit master promotion advances the present; a `meets_criteria` assessment or completed worker task cannot do so.
 
+### Directing master attention and explaining choices
+
+The scheduler should bring the master bounded selection requests, material cross-scope interactions, evidence changes affecting a selection, budget decisions, and genuine mandate gaps. Routine activity remains inspectable without requiring a master model call per edit. Each decision brief identifies the question, options, exact candidate and requirements, applicable evidence, historical or uncertain evidence, material dissent, and the consequence of deferring. Authorized roles can escalate a missed item with a reason; a digest must not make required coverage disappear. Queue policy and scalability remain to be qualified.
+
+For the human, explain a consequential choice or clarification in plain language: the question, considered options and reasons, governing priorities, supporting record references, uncertainties, and what would reopen the choice. Keep the summary proportionate; a short format must not conceal decisive dissent. A distinct role may check fidelity for consequential summaries. That check assesses faithful reporting, not program correctness or reviewer independence. Human answers follow their actual decision authority and become scoped changes only when authorized.
+
 ## Fractal coordination
 
 Subsystem coordination can repeat the same pattern within a bounded scope. Local acceptance must state what it assumes about the surrounding system. Parent-level validation assesses those assumptions and interactions.
@@ -100,6 +122,12 @@ Subsystem coordination can repeat the same pattern within a bounded scope. Local
 The global master need not approve every small experimental step. Its responsibility is coherent selection and visibility across the authorized project, including failures that span local boundaries. The number of agents, recursion depth, and scheduling policy remain design questions.
 
 Each active scope should declare resource bounds, a progress signal, stop conditions, and a condition for resumption. Repeated work with no new observation, hypothesis, or useful artifact calls for a change of method, a pause, or a bounded unresolved result. A candidate's failure does not make its author permanently unsuitable; capability assessments must retain task and context conditions.
+
+### Conserved budgets and returned discoveries
+
+Each child scope receives a recorded slice of the parent's remaining budget and a remaining depth. Child commitments plus the parent's review/composition reserve must not exceed the available budget in each tracked resource dimension. Reallocation, cancellation and pruning retain their reasons and existing evidence; in-flight expenditure is reconciled before unused capacity is reassigned. These are resource controls, not ownership of code elements. Allocation heuristics remain an open choice.
+
+When a scope pauses or stops, its report identifies assessed checkpoints, pruned continuations and their reasons, the unexplored frontier, assumptions about surrounding scopes, pending operations, spent resources and available remainder. A missing report means an incomplete result; it does not mean nothing was discovered or that the full slice is available again. Progress concerns relevant discoveries, candidate refinements and observations, not token production. A frontier item can be resumed under a new explicit budget.
 
 ## Human control and runtime continuity
 

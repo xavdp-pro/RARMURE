@@ -30,6 +30,22 @@ Public references: [SHAPER OS V1.15](https://github.com/xavdp-pro/SHAPER-OS-V1.1
 
 The broader research ambition is **coordinated collective reasoning beyond code**, potentially including product conception, research, system architecture, and decision preparation. Code remains the first concrete laboratory. Every additional domain would require its own evidence and acceptance rules; agent consensus cannot establish truth. See [the broader vision](VISION.md#collective-reasoning-beyond-code) and [domain-specific verification](REQUIREMENTS-AND-VALIDATION.md#verification-beyond-software).
 
+## Place in the shared approach
+
+Follow the [shared working method](https://github.com/xavdp-pro/SHAPER-OS-V1.15#shared-working-method):
+understand together, give form, put it to use, learn. This guide does not change
+the project’s authority or require another software component.
+
+**RARMURE helps a human-agent tandem explore and construct realizations from
+shared ideas.** Elaboration clarifies the intention; realization explores forms,
+compares their effects and feeds learning back into the design. Counter-review
+belongs to both activities, including the master's decisions.
+
+SHAPER OS contributes intentions, laws and recipes. Three Layers articulates
+meaning, execution and human use. PodMesh addresses universe infrastructure.
+These complementary roles do not impose a software dependency or a four-stage
+pipeline. RARMURE retains its own construction and validation contracts.
+
 ## Read the concept
 
 | Document | Purpose |

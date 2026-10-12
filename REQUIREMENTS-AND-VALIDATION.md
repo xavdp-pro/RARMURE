@@ -63,6 +63,12 @@ Record observer limitations as part of the evidence: unavailable dependencies, s
 
 Tests should examine both rejected invalid behavior and preserved legitimate behavior. A protection that blocks every request cannot qualify by passing only denial tests. When a defect is corrected, preserve a relevant regression case and revise the owning intent or invariant if its specification caused the defect. Changing a requirement or test solely to make a candidate pass requires explicit justification and the appropriate authority.
 
+### Applicability against an exact target
+
+For evidence used as current validation, record its validity set: the assessed candidate manifest, relevant requirement revisions, environment/toolchain identities, and relied-on dependency revisions. Compare those identities against the proposed target. Matching recorded conditions can establish applicability within the declared coverage; a relevant mismatch makes the observation stale for that target; incomplete conditions leave applicability unknown. This is distinct from the candidate assessment labels. A complete-looking declaration does not prove every hidden dependency was identified.
+
+Retain stale and uncertain evidence as history and as leads for further investigation. They cannot discharge a required current check. Relevant source, requirement or dependency changes require reassessment or a successor; an unrelated present advance does not automatically invalidate every older-base result. Reuse outside the original target needs an explicit, scoped applicability justification rather than a silently carried-forward success.
+
 ## Candidate maturation
 
 ### Path assessment and search state
@@ -84,6 +90,8 @@ Labels support bounded lookahead comparable to examining several chess moves, bu
 ### Promotion boundary
 
 Only the master can promote the selected state as the present. The runtime checks the exact assessed revisions, applicable validation, master authority, and expected prior present before a coherent durable transition. Tests read fixed candidate projections, never the moving present. Mounting a candidate, completing a test, or obtaining agent agreement does not promote the candidate.
+
+Promotion must check the active master authority and expected prior present revision, the exact selected candidate and governing requirements, every mandatory criterion and required review, and the applicability of supporting current evidence. Missing, failed, inconclusive, stale, or unknown required validation does not satisfy the gate. Retained dissent is evaluated against the criteria; neither majority agreement nor a generic waiver removes a mandatory obligation. Authorized requirement changes create a new governing revision and require reassessment, not retrospective approval under the old one. Interrupted or repeated promotion must reconcile to one coherent durable outcome. The concrete fencing and publication mechanism remains unimplemented.
 
 Future qualification must demonstrate denied worker reads and writes to the present, stable mount content while exploration advances, view-scoped write capture where supported, rejection of stale promotion, and recovery without a partially visible present.
 
@@ -125,6 +133,17 @@ It does not mean all alternatives have been explored, every future condition is 
 The primary research question is whether a shared representation of code, intentions, dependencies, alternatives, and evidence supports better coordinated collective reasoning and fractal exploration. Agents should be able to investigate the same code elements concurrently without exclusive ownership reservations. Separate working views still preserve each contribution; this objective does not authorize uncontrolled writes to one mutable state or imply a mutex-free runtime.
 
 Better collaboration could be useful even when elapsed time is unchanged or greater. It must produce a benefit under declared criteria while preserving mandatory software requirements, authority, isolation, and recovery guarantees. The human must be able to assess the additional cost. A speed gain is a separate possible benefit, not the sole acceptance condition.
+
+### The two primary outcome questions
+
+The human's decisive questions are: **does this help us make useful progress faster, and does it produce better results of higher quality?** Coordination, parallel activity, memory and fractal exploration are mechanisms to evaluate through those outcomes, not ends that substitute for them.
+
+| Primary outcome | Proposed comparison | Interpretation limit |
+| --- | --- | --- |
+| Faster useful progress | Elapsed time to an accepted change meeting the same declared quality threshold, including coordination, review, tests, integration, human clarification and rework | Earlier generation of a candidate or more tokens does not establish faster delivery |
+| Better result quality | Mandatory requirement coverage, defects and regressions under comparable checks, behavioral compatibility, maintainability and human usefulness against declared criteria | More reviewers, passing local checks or confident agreement do not establish higher quality |
+
+Report these two outcomes separately at comparable task and resource budgets. Where practical, also compare quality at a fixed time budget. The result may be faster at similar quality, better at similar time, better but slower, faster but worse, unchanged, or inconclusive. A faster result that violates mandatory requirements is unacceptable. A quality gain without a speed gain may still be worthwhile if the human accepts the time and resource trade-off. Do not collapse the two outcomes into an unexplained aggregate score. Neither improvement has been demonstrated for RARMURE.
 
 A future evaluation should define useful collaboration through observable outcomes rather than model agreement or the amount of discussion:
 

@@ -127,6 +127,14 @@ The evaluation stage addresses the [collaboration hypothesis](REQUIREMENTS-AND-V
 
 These are proposed phase exits, not completed milestones or a committed schedule. A useful first experiment would use two workers on one interacting behavior, rather than begin with a universal language.
 
+## Qualifying cooperation before implementation
+
+A paper walkthrough can check whether the [cooperation exchange contracts](AGENT-COOPERATION.md#comparable-assumptions-and-effects) are understandable without application code. In the authorization/cache scenario, record two issued working views, attributed assumption/effect clauses, a possible interaction, the condition that would resolve each objection, an explicit composition, the revocation experiment to run, a scope report, target-bound evidence requirements, and a human decision brief. Label every observation hypothetical; a paper chain cannot demonstrate enforcement or detector effectiveness.
+
+Once a bounded implementation is authorized, qualify access denial, meaningful interaction notifications, budget accounting, stale/unknown evidence rejection, missing-review handling, replay and coherent recovery with scripted fixtures before evaluating live-agent collaboration. Include an irrelevant change as well as a relevant dependency change so freshness policy is not merely universal invalidation.
+
+A later comparison can separate protocol benefit from representation benefit: worktrees with ordinary orchestration; worktrees with the same enhanced intention/review/search protocol; and virtual RAM views with that protocol. Hold tasks, routes, review requirements and declared resource budgets comparable. Rename tracking and other capabilities are experimental conditions to qualify, not assumed RARMURE advantages. The primary outcome questions are faster useful progress and better result quality, assessed separately under comparable tasks, quality thresholds and budgets. Useful alternatives, missed/irrelevant notifications, decision reconstruction and retained dissent help explain those outcomes; they do not substitute for them. Record costs and uncertainty. Equal outcomes are valid findings. No comparison is performed by this document.
+
 ## Open questions
 
 - What is the right unit of code identity across languages and refactorings?

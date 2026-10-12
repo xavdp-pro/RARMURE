@@ -340,6 +340,14 @@ Software construction remains the first concrete laboratory, where exact candida
 
 This is exploratory extension C42, not a change to the initial software implementation perimeter or proof of a general-purpose thinking system. See the [broader vision](VISION.md#collective-reasoning-beyond-code) and [verification beyond software](REQUIREMENTS-AND-VALIDATION.md#verification-beyond-software).
 
+The human's two primary evaluation questions are whether RARMURE advances useful work faster and whether it produces better, higher-quality results. Shared representation and collaboration are proposed means. Compare end-to-end time at a common quality threshold, and assess quality against declared requirements and comparable checks; where practical, compare quality at a fixed time budget. Keep costs and uncertainty visible. A speed gain and a quality gain are separate results, and neither is established today. See [the two outcome questions](REQUIREMENTS-AND-VALIDATION.md#the-two-primary-outcome-questions).
+
+### Making cooperation concrete
+
+The exchange refinements make existing collaboration intentions more assessable. Optional attributed assumption/effect clauses help participants notice possible interactions without reserving code. Discussions name what would resolve each material position and distinguish runnable checks, blocked empirical questions and genuine mandate gaps. Material dissent remains linked to conditions for reassessment. Child scopes conserve resource budgets and return checkpoints, unresolved frontier and reconciled resource records. The master receives consequential decision briefs rather than every edit; the human sees options, evidence limits and reasons in plain language.
+
+Evidence used for required current validation must apply to the exact candidate and requirements. Historical or uncertain records remain useful context but cannot discharge that obligation. Relevant changes need reassessment; unrelated present changes do not automatically invalidate everything. No majority vote or generic waiver removes a mandatory criterion. These are design contracts, not demonstrated runtime behavior. See [cooperation](AGENT-COOPERATION.md#comparable-assumptions-and-effects), [evidence applicability](REQUIREMENTS-AND-VALIDATION.md#applicability-against-an-exact-target), and [qualification steps](RESEARCH-AND-ROADMAP.md#qualifying-cooperation-before-implementation).
+
 ### First useful qualification and phase exits
 
 The smallest proposed case uses two workers on one interacting behavior, identified views, fixed candidates, a meaningful objection, and an experiment that discriminates between proposals. Keyless service and mock-model checks can precede any authorized provider-backed evaluation. This avoids making a universal language or model modification a prerequisite.
