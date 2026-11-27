@@ -114,3 +114,11 @@ RARMURE's original repository material is licensed under the **GNU Affero Genera
 The intent is to keep shared RARMURE improvements available under copyleft. Distribution of covered versions carries corresponding source obligations; a modified version supporting remote user interaction must offer its corresponding source to those users under section 13. Commercial use is permitted. Private modifications do not automatically require public release, and the license does not require submitting changes to this upstream repository.
 
 Independent projects created using RARMURE are not automatically licensed under AGPL merely because they use the tool; outputs are covered only when their content constitutes a covered work. This license governs RARMURE and its covered derivatives, not every program an agent may create.
+
+---
+
+## Support
+
+If you find this project useful and would like to support its development, you can buy me a coffee:
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/xavdp)
